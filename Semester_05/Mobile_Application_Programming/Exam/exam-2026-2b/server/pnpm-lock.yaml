@@ -21,8 +21,8 @@ importers:
         specifier: ^4.3.0
         version: 4.4.1
       ws:
-        specifier: ^8.4.0
-        version: 8.19.0
+        specifier: ^8.23.0
+        version: 8.23.0
 
 packages:
 
@@ -327,8 +327,8 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
-  ws@8.19.0:
-    resolution: {integrity: sha512-blAT2mjOEIi0ZzruJfIhb3nps74PRWTCz1IjglWEEpQl5XS/UNama6u2/rjFkDDouqr4L67ry+1aGIALViWjDg==}
+  ws@8.23.0:
+    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -659,6 +659,6 @@ snapshots:
 
   vary@1.1.2: {}
 
-  ws@8.19.0: {}
+  ws@8.23.0: {}
 
   ylru@1.4.0: {}
